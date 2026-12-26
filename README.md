@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**Vamsi-yadav-123/Vamsi-Yadav-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gumma Vamsi 👋
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+
+### 1. Secure File Encryption
+Java desktop application for encrypting and decrypting files using AES encryption.
+
+🔗 [View Project](https://github.com/Vamsi-yadav-123/SecureFileEncryption)
+
+### 2. E-commerce Inventory System
+
+🔗 [View Project](https://github.com/Mallika17-makkena/Ecommerce-Inventory-System)
+
+### 3. Real Estate Due Diligence Agent
+
+🔗 [View Project](https://github.com/springboardmentor901/Java-Real-Estate-Due-Diligence-Agent-Team2)
+
+---
+
+Thank you for visiting my profile!
